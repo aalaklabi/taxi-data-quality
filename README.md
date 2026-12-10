@@ -37,4 +37,4 @@ CASE WHEN dropoff <= pickup THEN 1 ELSE 0 END AS nonpositive_duration
 
 The data is a teaching subset of TLC records. Non-itemized surcharges limit fare-component reconciliation, so that diagnostic is outside the six-rule pass count. Trip rows and timestamps are available upstream.
 
-[Data dictionary and provenance](DATA.md) · [NYC TLC public data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+[Data dictionary and provenance](DATA.md) · [NYC TLC public data](https://home4.nyc.gov/site/tlc/about/raw-data.page)
