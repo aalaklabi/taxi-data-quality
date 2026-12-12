@@ -1,12 +1,14 @@
 # Taxi Trip Data Quality Assessment
 
-**Data quality · SQL and Power BI · New York City, March 2019 sample**
+Catch trip records that could distort reporting, from impossible durations to missing pickup zones.
 
-Which checks determine whether trip records are ready for reporting? This case study shows how six flags vary by taxi colour and pickup borough.
+![Published taxi data quality dashboard with audit counts and reporting readiness](assets/dashboard.jpg)
+
+**Data quality · SQL and Power BI · New York City, March 2019 sample**
 
 [Website case study](https://aalaklabi.com/en/work/taxi-data-quality/) · [Interactive dashboard](https://aalaklabi.com/dashboards/taxi-data-quality/)
 
-![Published taxi data quality dashboard with audit counts and reporting readiness](assets/dashboard.jpg)
+Flags can be compared by taxi colour and pickup borough.
 
 The six rules flag **214 of 6,433** records. **96.67%** pass. A single record can fail more than one rule.
 
